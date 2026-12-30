@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "variflask": { "type": "http", "url": "https://agent.variflask.com/claude/mcp" }
+  }
+}

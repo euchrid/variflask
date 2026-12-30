@@ -1,0 +1,16 @@
+{
+  "name": "variflask",
+  "displayName": "VariFlask",
+  "version": "1.0.0",
+  "description": "Find out why visitors to your site don't buy or sign up, then add the VariFlask snippet and test a fix.",
+  "author": { "name": "VariFlask", "url": "https://variflask.com" },
+  "homepage": "https://variflask.com/docs/chatgpt-and-claude/",
+  "repository": "https://github.com/euchrid/variflask",
+  "license": "MIT",
+  "keywords": ["ab-testing", "conversion", "landing-page", "analytics"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://variflask.com/docs/chatgpt-and-claude/",
+  "supportUrl": "https://variflask.com/contact/",
+  "privacyPolicyUrl": "https://variflask.com/privacy/",
+  "termsOfServiceUrl": "https://variflask.com/terms/"
+}
